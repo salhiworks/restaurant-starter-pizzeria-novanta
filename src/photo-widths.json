@@ -1,0 +1,110 @@
+{
+  "photos/pie.png": [
+    480,
+    720,
+    960,
+    1200,
+    1440
+  ],
+  "photos/stone.jpg": [
+    960,
+    1440,
+    2000
+  ],
+  "photos/share.jpg": [],
+  "photos/marinara.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/margherita.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/margherita-dop.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/diavola.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/capricciosa.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/nduja.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/quattro-formaggi.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/funghi-salsiccia.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/patate.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/prosciutto-rucola.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/forno.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/montanara.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/arancini.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/tiramisu.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/hazelnut-pizzetta.jpg": [
+    480,
+    960,
+    1440
+  ],
+  "photos/oven.jpg": [
+    640,
+    1280,
+    2000
+  ],
+  "photos/still.jpg": [
+    640,
+    1280,
+    1800
+  ],
+  "photos/dough.jpg": [
+    480,
+    960,
+    1200
+  ],
+  "photos/room.jpg": [
+    640,
+    1280,
+    2000
+  ]
+}

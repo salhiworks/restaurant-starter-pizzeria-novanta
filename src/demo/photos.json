@@ -1,0 +1,19 @@
+{
+  "items": {
+    "Marinara": "photos/marinara.jpg",
+    "Margherita": "photos/margherita.jpg",
+    "Margherita DOP": "photos/margherita-dop.jpg",
+    "Diavola": "photos/diavola.jpg",
+    "Capricciosa": "photos/capricciosa.jpg",
+    "Nduja & hot honey": "photos/nduja.jpg",
+    "Quattro formaggi": "photos/quattro-formaggi.jpg",
+    "Funghi e salsiccia": "photos/funghi-salsiccia.jpg",
+    "Patate e rosmarino": "photos/patate.jpg",
+    "Prosciutto e rucola": "photos/prosciutto-rucola.jpg",
+    "Pizza del forno": "photos/forno.jpg",
+    "Montanara": "photos/montanara.jpg",
+    "Arancini (3)": "photos/arancini.jpg",
+    "Tiramisù": "photos/tiramisu.jpg",
+    "Hazelnut pizzetta": "photos/hazelnut-pizzetta.jpg"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/pizzeria-novanta (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real restaurant replaces them with its own.",
+  "photos": [
+    { "name": "pie", "master": "generated/pie-cutout", "ratio": "1:1", "width": 1600, "alpha": true, "widths": [480, 720, 960, 1200, 1440], "avif": true, "alt": "A margherita seen from above: blistered crust, tomato, fior di latte and basil" },
+    { "name": "stone", "master": "generated/stone", "ratio": "3:2", "width": 2000, "widths": [960, 1440, 2000], "alt": "" },
+    { "name": "share", "master": "generated/master-a", "ratio": "40:21", "width": 1200, "position": "centre", "widths": [], "alt": "A margherita from above on a pale stone counter" },
+    { "name": "marinara", "master": "generated/marinara", "ratio": "1:1", "width": 1440, "alt": "Marinara from above: tomato, garlic, oregano and olive oil" },
+    { "name": "margherita", "master": "generated/master-a", "ratio": "1:1", "width": 1440, "alt": "Margherita from above: tomato, fior di latte and basil" },
+    { "name": "margherita-dop", "master": "generated/dop", "ratio": "1:1", "width": 1440, "alt": "Margherita DOP from above with torn buffalo mozzarella and basil" },
+    { "name": "diavola", "master": "generated/diavola", "ratio": "1:1", "width": 1440, "alt": "Diavola from above with spicy salami and red chili" },
+    { "name": "capricciosa", "master": "generated/capricciosa", "ratio": "1:1", "width": 1440, "alt": "Capricciosa from above with ham, mushrooms, artichokes and olives" },
+    { "name": "nduja", "master": "generated/nduja", "ratio": "1:1", "width": 1440, "alt": "Nduja and hot honey pizza from above with basil" },
+    { "name": "quattro-formaggi", "master": "generated/formaggi", "ratio": "1:1", "width": 1440, "alt": "Quattro formaggi from above, a white pizza with gorgonzola and black pepper" },
+    { "name": "funghi-salsiccia", "master": "generated/funghi", "ratio": "1:1", "width": 1440, "alt": "White pizza from above with roasted mushrooms, fennel sausage and thyme" },
+    { "name": "patate", "master": "generated/patate", "ratio": "1:1", "width": 1440, "alt": "White pizza from above with thin potato slices and rosemary" },
+    { "name": "prosciutto-rucola", "master": "generated/prosciutto", "ratio": "1:1", "width": 1440, "alt": "White pizza from above with prosciutto, arugula and parmigiano" },
+    { "name": "forno", "master": "generated/forno", "ratio": "1:1", "width": 1440, "alt": "White pizza from above with pistachio pesto, mortadella and burrata" },
+    { "name": "montanara", "master": "generated/montanara", "ratio": "1:1", "width": 1440, "alt": "A montanara from above: fried pizza dough with tomato, pecorino and basil" },
+    { "name": "arancini", "master": "generated/arancini", "ratio": "1:1", "width": 1440, "alt": "Three arancini from above, one broken open to show saffron rice and peas, with a dish of marinara" },
+    { "name": "tiramisu", "master": "generated/tiramisu", "ratio": "1:1", "width": 1440, "alt": "A square of tiramisu dusted with cocoa on a dark stoneware plate" },
+    { "name": "hazelnut-pizzetta", "master": "generated/pizzetta", "ratio": "1:1", "width": 1440, "alt": "A small pizza spread with chocolate hazelnut cream, chopped hazelnuts and powdered sugar" },
+    { "name": "oven", "master": "generated/oven", "ratio": "3:2", "width": 2000, "widths": [640, 1280, 2000], "alt": "A pizza blistering beside the flames in a tiled wood-fired oven, turned with a long peel" },
+    { "name": "still", "master": "generated/ingredients", "ratio": "3:2", "width": 1800, "widths": [640, 1280, 1800], "alt": "San Marzano tomatoes, fior di latte, basil, olive oil, flour and salt on a stone counter" },
+    { "name": "dough", "master": "generated/dough", "ratio": "4:5", "width": 1200, "widths": [480, 960, 1200], "alt": "Hands pressing out a ball of pizza dough on a floured stone counter" },
+    { "name": "room", "master": "generated/room", "ratio": "3:2", "width": 2000, "widths": [640, 1280, 2000], "alt": "The pizzeria at dusk: a stone counter, window stools and the tiled oven glowing at the back" }
+  ]
+}

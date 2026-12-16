@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the restaurant's settings.
+         A real restaurant changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Novanta Pizza — Neapolitan pizza on Wickham Row, Providence</title>
+    <meta name="description" content="Neapolitan pizza from a 905°F wood oven on Wickham Row, Providence. Order online for pickup or delivery.">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Novanta Pizza">
+    <meta property="og:title" content="Novanta Pizza — ninety seconds at 905°F">
+    <meta property="og:description" content="Neapolitan pizza from a wood oven on Wickham Row, Providence. Order online for pickup or delivery.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A margherita seen from above on a grey stone counter">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The turning pie at the top of the home page is the largest picture: fetch it first. -->
+    <link rel="preload" as="image" type="image/avif" href="/photos/pie.960w.avif" imagesrcset="/photos/pie.480w.avif 480w, /photos/pie.720w.avif 720w, /photos/pie.960w.avif 960w, /photos/pie.1200w.avif 1200w, /photos/pie.1440w.avif 1440w" imagesizes="(min-width: 1800px) 680px, (min-width: 960px) 40vw, (min-width: 560px) 390px, 72vw" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Novanta Pizza",
+        "servesCuisine": ["Pizza", "Italian"],
+        "telephone": "+1-401-555-0164",
+        "email": "hello@novanta-pizza.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "41 Wickham Row",
+          "addressLocality": "Providence",
+          "addressRegion": "RI",
+          "postalCode": "02903",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/#menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
