@@ -29,7 +29,7 @@
       {
         "code": "fish",
         "label": "Fish",
-        "usedBy": 1,
+        "usedBy": 11,
         "builtin": true
       },
       {
@@ -47,7 +47,7 @@
       {
         "code": "milk",
         "label": "Milk",
-        "usedBy": 20,
+        "usedBy": 21,
         "builtin": true
       },
       {
@@ -95,30 +95,30 @@
     ],
     "categories": [
       {
-        "id": "90d2188c-bcbd-4e0b-9e93-888ef556cc4e",
+        "id": "e2c4895a-43bb-46f0-8e1e-78f66c615ee4",
         "name": "Rosse",
         "items": [
           {
-            "id": "3dbb8426-34a3-4d15-bb3d-99f0c1402d49",
+            "id": "b0f10d98-a1ef-4a04-a23c-11fcdecc9b12",
             "name": "Marinara",
             "image": "photos/marinara.jpg",
             "price": null,
             "visible": true,
             "groupIds": [
-              "0bf1bf2e-f666-4449-9447-9ecb525a997f",
-              "d72f16b4-6b48-43bb-9fd9-bd63c0823dc9",
-              "553742d9-10c5-4a67-82b1-9f20ce64387a"
+              "54655ff4-c877-4fc0-888e-2f737b11730b",
+              "87f1319c-b325-4b97-8f1b-a3df45a99164",
+              "77028b4a-73f3-400f-a74e-836b61c4f97e"
             ],
             "variants": [
               {
-                "id": "25390c23-b180-4aed-9cb6-05907ad75271",
+                "id": "7e49a171-d22d-4c4b-b5f1-087548fdb745",
                 "name": "12\"",
                 "price": 1400,
                 "available": true,
                 "availableAgainAt": null
               },
               {
-                "id": "91b269f2-5b6b-4f70-a312-531bba2866ad",
+                "id": "a6439bf9-7e53-465a-8bf7-8ce5e30876ec",
                 "name": "16\"",
                 "price": 1900,
                 "available": true,
@@ -129,11 +129,19 @@
               {
                 "code": "gluten",
                 "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.817Z",
-            "categoryId": "90d2188c-bcbd-4e0b-9e93-888ef556cc4e",
+            "updatedAt": "2026-12-22T17:10:52.655Z",
+            "categoryId": "e2c4895a-43bb-46f0-8e1e-78f66c615ee4",
             "description": "San Marzano tomato, garlic, oregano, olive oil. The original.",
             "dietaryTags": [
               "vegan"
@@ -144,26 +152,26 @@
             "allowInstructions": true
           },
           {
-            "id": "4449c0a2-fada-41e7-b76c-0ceb6925bb28",
+            "id": "e10379a2-b462-4def-ac0b-8e1e51f991f8",
             "name": "Margherita",
             "image": "photos/margherita.jpg",
             "price": null,
             "visible": true,
             "groupIds": [
-              "0bf1bf2e-f666-4449-9447-9ecb525a997f",
-              "d72f16b4-6b48-43bb-9fd9-bd63c0823dc9",
-              "553742d9-10c5-4a67-82b1-9f20ce64387a"
+              "54655ff4-c877-4fc0-888e-2f737b11730b",
+              "87f1319c-b325-4b97-8f1b-a3df45a99164",
+              "77028b4a-73f3-400f-a74e-836b61c4f97e"
             ],
             "variants": [
               {
-                "id": "9401e2e9-dbc7-4d14-85e1-f2c80d9a0f9f",
+                "id": "a541cb8d-b78a-4fe8-85c4-a23ce4fef91c",
                 "name": "12\"",
                 "price": 1600,
                 "available": true,
                 "availableAgainAt": null
               },
               {
-                "id": "1ed252a9-ee78-4607-8ae3-c59a603d46fd",
+                "id": "3c423f55-7210-4bfa-aa69-45e76f5946af",
                 "name": "16\"",
                 "price": 2200,
                 "available": true,
@@ -176,13 +184,17 @@
                 "level": "contains"
               },
               {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
                 "code": "milk",
                 "level": "contains"
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.831Z",
-            "categoryId": "90d2188c-bcbd-4e0b-9e93-888ef556cc4e",
+            "updatedAt": "2026-12-22T17:10:52.670Z",
+            "categoryId": "e2c4895a-43bb-46f0-8e1e-78f66c615ee4",
             "description": "Tomato, fior di latte, basil, olive oil.",
             "dietaryTags": [
               "vegetarian"
@@ -193,26 +205,26 @@
             "allowInstructions": true
           },
           {
-            "id": "5b5df0c6-04b3-4e62-b71c-60465e62b2c6",
+            "id": "82de43df-bd83-454d-a22f-26a121922453",
             "name": "Margherita DOP",
             "image": "photos/margherita-dop.jpg",
             "price": null,
             "visible": true,
             "groupIds": [
-              "0bf1bf2e-f666-4449-9447-9ecb525a997f",
-              "d72f16b4-6b48-43bb-9fd9-bd63c0823dc9",
-              "553742d9-10c5-4a67-82b1-9f20ce64387a"
+              "54655ff4-c877-4fc0-888e-2f737b11730b",
+              "87f1319c-b325-4b97-8f1b-a3df45a99164",
+              "77028b4a-73f3-400f-a74e-836b61c4f97e"
             ],
             "variants": [
               {
-                "id": "c71da1fe-d9a3-4f17-b9a3-635aae25983e",
+                "id": "2baa1e3b-2af5-479d-afe7-d397dba1d192",
                 "name": "12\"",
                 "price": 1900,
                 "available": true,
                 "availableAgainAt": null
               },
               {
-                "id": "863fd290-e071-4e21-856b-4bb6e269ec9f",
+                "id": "0b3cd23c-4aa6-470b-a0e6-4724e07c3477",
                 "name": "16\"",
                 "price": 2500,
                 "available": false,
@@ -225,13 +237,17 @@
                 "level": "contains"
               },
               {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
                 "code": "milk",
                 "level": "contains"
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.839Z",
-            "categoryId": "90d2188c-bcbd-4e0b-9e93-888ef556cc4e",
+            "updatedAt": "2026-12-22T17:10:52.677Z",
+            "categoryId": "e2c4895a-43bb-46f0-8e1e-78f66c615ee4",
             "description": "Tomato, buffalo mozzarella, basil, aged pecorino.",
             "dietaryTags": [
               "vegetarian"
@@ -242,26 +258,26 @@
             "allowInstructions": true
           },
           {
-            "id": "5ec5df94-eb66-4d8e-a3e2-ec6d8bdec328",
+            "id": "be06aea2-b1a9-4247-853b-5249b0130fff",
             "name": "Diavola",
             "image": "photos/diavola.jpg",
             "price": null,
             "visible": true,
             "groupIds": [
-              "0bf1bf2e-f666-4449-9447-9ecb525a997f",
-              "d72f16b4-6b48-43bb-9fd9-bd63c0823dc9",
-              "553742d9-10c5-4a67-82b1-9f20ce64387a"
+              "54655ff4-c877-4fc0-888e-2f737b11730b",
+              "87f1319c-b325-4b97-8f1b-a3df45a99164",
+              "77028b4a-73f3-400f-a74e-836b61c4f97e"
             ],
             "variants": [
               {
-                "id": "1b4ec52e-2351-4255-a5b1-deffc26f3b7f",
+                "id": "cd0c63b8-b027-4aee-92df-d3b9f8eaae9b",
                 "name": "12\"",
                 "price": 1900,
                 "available": true,
                 "availableAgainAt": null
               },
               {
-                "id": "3a4afb71-f9c1-437e-ba6d-7198cfc9e8dc",
+                "id": "c25f4340-c942-471a-a5d9-11331ff3c1e8",
                 "name": "16\"",
                 "price": 2500,
                 "available": true,
@@ -274,13 +290,17 @@
                 "level": "contains"
               },
               {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
                 "code": "milk",
                 "level": "contains"
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.847Z",
-            "categoryId": "90d2188c-bcbd-4e0b-9e93-888ef556cc4e",
+            "updatedAt": "2026-12-22T17:10:52.683Z",
+            "categoryId": "e2c4895a-43bb-46f0-8e1e-78f66c615ee4",
             "description": "Tomato, fior di latte, spicy salami, Calabrian chili.",
             "dietaryTags": [
               "spicy"
@@ -291,26 +311,26 @@
             "allowInstructions": true
           },
           {
-            "id": "21ae0ba5-b94a-4a2c-a495-5286cc976590",
+            "id": "c2faefe1-58d9-4480-91f2-14900d6f467c",
             "name": "Capricciosa",
             "image": "photos/capricciosa.jpg",
             "price": null,
             "visible": true,
             "groupIds": [
-              "0bf1bf2e-f666-4449-9447-9ecb525a997f",
-              "d72f16b4-6b48-43bb-9fd9-bd63c0823dc9",
-              "553742d9-10c5-4a67-82b1-9f20ce64387a"
+              "54655ff4-c877-4fc0-888e-2f737b11730b",
+              "87f1319c-b325-4b97-8f1b-a3df45a99164",
+              "77028b4a-73f3-400f-a74e-836b61c4f97e"
             ],
             "variants": [
               {
-                "id": "3d43d638-2a12-4b89-8dad-8d1b789c158e",
+                "id": "5169c130-5281-4d80-b830-f0f59ac5705c",
                 "name": "12\"",
                 "price": 2000,
                 "available": true,
                 "availableAgainAt": null
               },
               {
-                "id": "1d094e0d-3669-45c6-82fb-9f8d02ebcc19",
+                "id": "b5a35b5d-a5ce-4290-9653-3010895175b6",
                 "name": "16\"",
                 "price": 2600,
                 "available": true,
@@ -323,13 +343,17 @@
                 "level": "contains"
               },
               {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
                 "code": "milk",
                 "level": "contains"
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.855Z",
-            "categoryId": "90d2188c-bcbd-4e0b-9e93-888ef556cc4e",
+            "updatedAt": "2026-12-22T17:10:52.689Z",
+            "categoryId": "e2c4895a-43bb-46f0-8e1e-78f66c615ee4",
             "description": "Tomato, fior di latte, ham, mushrooms, artichokes, olives.",
             "dietaryTags": [],
             "maxQuantity": null,
@@ -338,26 +362,26 @@
             "allowInstructions": true
           },
           {
-            "id": "dd08e792-b920-43b9-9ca7-7fb77cec8edb",
+            "id": "11be1008-6834-4803-870c-2996f44e3e19",
             "name": "Nduja & hot honey",
             "image": "photos/nduja.jpg",
             "price": null,
             "visible": true,
             "groupIds": [
-              "0bf1bf2e-f666-4449-9447-9ecb525a997f",
-              "d72f16b4-6b48-43bb-9fd9-bd63c0823dc9",
-              "553742d9-10c5-4a67-82b1-9f20ce64387a"
+              "54655ff4-c877-4fc0-888e-2f737b11730b",
+              "87f1319c-b325-4b97-8f1b-a3df45a99164",
+              "77028b4a-73f3-400f-a74e-836b61c4f97e"
             ],
             "variants": [
               {
-                "id": "541f1988-45fd-44da-bbcd-a33cde0cc66e",
+                "id": "91051a18-0dd3-4825-a5de-5887aa233ded",
                 "name": "12\"",
                 "price": 2000,
                 "available": true,
                 "availableAgainAt": null
               },
               {
-                "id": "64d12d6a-ebdc-43ad-abb3-0311bf51aa47",
+                "id": "862e685a-2618-40c6-b41c-f366915826ba",
                 "name": "16\"",
                 "price": 2600,
                 "available": true,
@@ -370,13 +394,17 @@
                 "level": "contains"
               },
               {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
                 "code": "milk",
                 "level": "contains"
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.861Z",
-            "categoryId": "90d2188c-bcbd-4e0b-9e93-888ef556cc4e",
+            "updatedAt": "2026-12-22T17:10:52.695Z",
+            "categoryId": "e2c4895a-43bb-46f0-8e1e-78f66c615ee4",
             "description": "Tomato, fior di latte, spicy nduja, hot honey, basil.",
             "dietaryTags": [
               "spicy"
@@ -389,34 +417,34 @@
         ],
         "visible": true,
         "windows": [],
-        "updatedAt": "2026-12-15T02:38:53.781Z",
+        "updatedAt": "2026-12-22T17:10:52.624Z",
         "description": "Tomato base. 12\" for one, 16\" to share. Ninety seconds at 905°F."
       },
       {
-        "id": "01fd3c85-a4d5-4c82-9a7e-e60caa8a7b91",
+        "id": "4a261320-cd3b-4627-9c52-9251904afb26",
         "name": "Bianche",
         "items": [
           {
-            "id": "0c762044-b669-4053-9332-3e433a93a715",
+            "id": "20b153ec-d995-4ac1-af89-0252e9874015",
             "name": "Quattro formaggi",
             "image": "photos/quattro-formaggi.jpg",
             "price": null,
             "visible": true,
             "groupIds": [
-              "0bf1bf2e-f666-4449-9447-9ecb525a997f",
-              "d72f16b4-6b48-43bb-9fd9-bd63c0823dc9",
-              "553742d9-10c5-4a67-82b1-9f20ce64387a"
+              "54655ff4-c877-4fc0-888e-2f737b11730b",
+              "87f1319c-b325-4b97-8f1b-a3df45a99164",
+              "77028b4a-73f3-400f-a74e-836b61c4f97e"
             ],
             "variants": [
               {
-                "id": "abe89cbd-4f70-4347-b674-c373e13ac90b",
+                "id": "b6425ae7-4157-42a7-9fee-37e7156e41f8",
                 "name": "12\"",
                 "price": 1900,
                 "available": true,
                 "availableAgainAt": null
               },
               {
-                "id": "2804a9d6-ba4c-4b49-bc13-01223e61401f",
+                "id": "9408f726-70dd-4f7c-a570-a5b8674a80ec",
                 "name": "16\"",
                 "price": 2500,
                 "available": true,
@@ -429,13 +457,17 @@
                 "level": "contains"
               },
               {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
                 "code": "milk",
                 "level": "contains"
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.868Z",
-            "categoryId": "01fd3c85-a4d5-4c82-9a7e-e60caa8a7b91",
+            "updatedAt": "2026-12-22T17:10:52.702Z",
+            "categoryId": "4a261320-cd3b-4627-9c52-9251904afb26",
             "description": "Fior di latte, gorgonzola, fontina, pecorino, black pepper.",
             "dietaryTags": [
               "vegetarian"
@@ -446,26 +478,26 @@
             "allowInstructions": true
           },
           {
-            "id": "b81c57c5-fed0-471f-b951-572455f40c22",
+            "id": "d3c8782d-a981-43b6-8a7a-a350746a0979",
             "name": "Funghi e salsiccia",
             "image": "photos/funghi-salsiccia.jpg",
             "price": null,
             "visible": true,
             "groupIds": [
-              "0bf1bf2e-f666-4449-9447-9ecb525a997f",
-              "d72f16b4-6b48-43bb-9fd9-bd63c0823dc9",
-              "553742d9-10c5-4a67-82b1-9f20ce64387a"
+              "54655ff4-c877-4fc0-888e-2f737b11730b",
+              "87f1319c-b325-4b97-8f1b-a3df45a99164",
+              "77028b4a-73f3-400f-a74e-836b61c4f97e"
             ],
             "variants": [
               {
-                "id": "30b433a2-75bf-485e-b34b-cf963e205541",
+                "id": "b5ea2e34-2d60-4ac3-9d0c-4ee685f864c1",
                 "name": "12\"",
                 "price": 2000,
                 "available": true,
                 "availableAgainAt": null
               },
               {
-                "id": "88bc21d8-cf28-4b8d-87a5-d54b28d97e5f",
+                "id": "ab2b04be-b119-48b4-8e53-92ede94c1bf6",
                 "name": "16\"",
                 "price": 2600,
                 "available": true,
@@ -478,13 +510,17 @@
                 "level": "contains"
               },
               {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
                 "code": "milk",
                 "level": "contains"
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.874Z",
-            "categoryId": "01fd3c85-a4d5-4c82-9a7e-e60caa8a7b91",
+            "updatedAt": "2026-12-22T17:10:52.707Z",
+            "categoryId": "4a261320-cd3b-4627-9c52-9251904afb26",
             "description": "Fior di latte, roasted mushrooms, fennel sausage, thyme.",
             "dietaryTags": [],
             "maxQuantity": null,
@@ -493,26 +529,26 @@
             "allowInstructions": true
           },
           {
-            "id": "9fc827fc-23dd-46fc-b0f3-82b1becf7f8c",
+            "id": "eb17ae65-2671-4681-863d-0c411243f299",
             "name": "Patate e rosmarino",
             "image": "photos/patate.jpg",
             "price": null,
             "visible": true,
             "groupIds": [
-              "0bf1bf2e-f666-4449-9447-9ecb525a997f",
-              "d72f16b4-6b48-43bb-9fd9-bd63c0823dc9",
-              "553742d9-10c5-4a67-82b1-9f20ce64387a"
+              "54655ff4-c877-4fc0-888e-2f737b11730b",
+              "87f1319c-b325-4b97-8f1b-a3df45a99164",
+              "77028b4a-73f3-400f-a74e-836b61c4f97e"
             ],
             "variants": [
               {
-                "id": "8ed879d6-921f-4049-bdd3-12035f5416d8",
+                "id": "0116f4ff-0464-4dd3-93be-2d61a007fb3d",
                 "name": "12\"",
                 "price": 1800,
                 "available": true,
                 "availableAgainAt": null
               },
               {
-                "id": "84cbb5da-cef8-4e78-be2a-502f5ae87924",
+                "id": "7efae2d3-6c2a-4c45-b8ad-b495eef1ae41",
                 "name": "16\"",
                 "price": 2400,
                 "available": true,
@@ -525,13 +561,17 @@
                 "level": "contains"
               },
               {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
                 "code": "milk",
                 "level": "contains"
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.880Z",
-            "categoryId": "01fd3c85-a4d5-4c82-9a7e-e60caa8a7b91",
+            "updatedAt": "2026-12-22T17:10:52.713Z",
+            "categoryId": "4a261320-cd3b-4627-9c52-9251904afb26",
             "description": "Thin potato, rosemary, fior di latte, sea salt.",
             "dietaryTags": [
               "vegetarian"
@@ -542,26 +582,26 @@
             "allowInstructions": true
           },
           {
-            "id": "df3d6f61-5224-4b59-b3d5-37a8b06d716a",
+            "id": "f8d485e7-5564-4270-b34d-95840682dce4",
             "name": "Prosciutto e rucola",
             "image": "photos/prosciutto-rucola.jpg",
             "price": null,
             "visible": true,
             "groupIds": [
-              "0bf1bf2e-f666-4449-9447-9ecb525a997f",
-              "d72f16b4-6b48-43bb-9fd9-bd63c0823dc9",
-              "553742d9-10c5-4a67-82b1-9f20ce64387a"
+              "54655ff4-c877-4fc0-888e-2f737b11730b",
+              "87f1319c-b325-4b97-8f1b-a3df45a99164",
+              "77028b4a-73f3-400f-a74e-836b61c4f97e"
             ],
             "variants": [
               {
-                "id": "a3e81da6-4301-4f29-a39c-9d894b438ef5",
+                "id": "0c1b071c-52b8-4177-b9b5-7a107891ce3c",
                 "name": "12\"",
                 "price": 2100,
                 "available": true,
                 "availableAgainAt": null
               },
               {
-                "id": "e4cd4310-1485-49a1-97c9-9fec097b7a59",
+                "id": "a0e66633-148f-496e-a652-b7491965a173",
                 "name": "16\"",
                 "price": 2700,
                 "available": true,
@@ -574,13 +614,17 @@
                 "level": "contains"
               },
               {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
                 "code": "milk",
                 "level": "contains"
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.885Z",
-            "categoryId": "01fd3c85-a4d5-4c82-9a7e-e60caa8a7b91",
+            "updatedAt": "2026-12-22T17:10:52.718Z",
+            "categoryId": "4a261320-cd3b-4627-9c52-9251904afb26",
             "description": "Fior di latte, prosciutto added after the oven, arugula, parmigiano.",
             "dietaryTags": [],
             "maxQuantity": null,
@@ -591,32 +635,32 @@
         ],
         "visible": true,
         "windows": [],
-        "updatedAt": "2026-12-15T02:38:53.788Z",
+        "updatedAt": "2026-12-22T17:10:52.629Z",
         "description": "No tomato. Cream, cheese and the good oil."
       },
       {
-        "id": "26032e98-f6a0-4ab2-b9b0-169f0c13025f",
+        "id": "68a0c58e-3bb8-479a-aceb-b08d67acfbd9",
         "name": "Weekend pie",
         "items": [
           {
-            "id": "07180725-655e-4359-a25d-33d48ac5f407",
+            "id": "6e062d36-ad0c-4e87-b687-52ad8f752e7d",
             "name": "Pizza del forno",
             "image": "photos/forno.jpg",
             "price": null,
             "visible": true,
             "groupIds": [
-              "d72f16b4-6b48-43bb-9fd9-bd63c0823dc9"
+              "87f1319c-b325-4b97-8f1b-a3df45a99164"
             ],
             "variants": [
               {
-                "id": "a979c2f1-bbfb-4fab-93c2-ff5327ac887b",
+                "id": "ac6d5745-98ac-48d6-b8d8-75266a61faf6",
                 "name": "12\"",
                 "price": 2100,
                 "available": true,
                 "availableAgainAt": null
               },
               {
-                "id": "75e769d6-c3a9-47e5-8523-91142c1aca95",
+                "id": "b915a6d6-edef-44ab-b18a-e6393ffde86e",
                 "name": "16\"",
                 "price": 2800,
                 "available": true,
@@ -634,8 +678,8 @@
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.892Z",
-            "categoryId": "26032e98-f6a0-4ab2-b9b0-169f0c13025f",
+            "updatedAt": "2026-12-22T17:10:52.724Z",
+            "categoryId": "68a0c58e-3bb8-479a-aceb-b08d67acfbd9",
             "description": "Whatever the oven crew is proud of this weekend. Ask when you pick up.",
             "dietaryTags": [],
             "maxQuantity": null,
@@ -662,15 +706,15 @@
             "weekday": 7
           }
         ],
-        "updatedAt": "2026-12-15T02:38:53.793Z",
+        "updatedAt": "2026-12-22T17:10:52.633Z",
         "description": "Friday to Sunday, until the dough runs out."
       },
       {
-        "id": "76d80245-4ea3-4bc9-afcf-afdb522805b3",
+        "id": "2bfcb883-f978-43d8-8838-84d41c7950eb",
         "name": "Fritti & starters",
         "items": [
           {
-            "id": "6ee20557-68b7-4ff0-a774-c1a597414ebf",
+            "id": "a7929e18-5947-4afb-b708-436bc0f1bf06",
             "name": "Montanara",
             "image": "photos/montanara.jpg",
             "price": 900,
@@ -688,8 +732,8 @@
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.897Z",
-            "categoryId": "76d80245-4ea3-4bc9-afcf-afdb522805b3",
+            "updatedAt": "2026-12-22T17:10:52.729Z",
+            "categoryId": "2bfcb883-f978-43d8-8838-84d41c7950eb",
             "description": "Fried pizza dough, tomato, pecorino, basil.",
             "dietaryTags": [
               "vegetarian"
@@ -700,7 +744,7 @@
             "allowInstructions": true
           },
           {
-            "id": "6adb827d-ac23-4cb1-aacc-9b5b099855a1",
+            "id": "87a3a78e-6d24-4b59-8cca-9f478d6a6c9c",
             "name": "Arancini (3)",
             "image": "photos/arancini.jpg",
             "price": 1100,
@@ -722,8 +766,8 @@
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.904Z",
-            "categoryId": "76d80245-4ea3-4bc9-afcf-afdb522805b3",
+            "updatedAt": "2026-12-22T17:10:52.734Z",
+            "categoryId": "2bfcb883-f978-43d8-8838-84d41c7950eb",
             "description": "Saffron rice, peas, fior di latte, with marinara.",
             "dietaryTags": [
               "vegetarian"
@@ -734,7 +778,7 @@
             "allowInstructions": true
           },
           {
-            "id": "218e87f2-6ee5-4d7b-9741-693009e12cbf",
+            "id": "e12633b0-9675-4fe1-a915-d7adc4c2c3cd",
             "name": "Burrata & tomatoes",
             "image": null,
             "price": 1450,
@@ -752,8 +796,8 @@
               }
             ],
             "available": false,
-            "updatedAt": "2026-12-15T02:38:53.989Z",
-            "categoryId": "76d80245-4ea3-4bc9-afcf-afdb522805b3",
+            "updatedAt": "2026-12-22T17:10:52.826Z",
+            "categoryId": "2bfcb883-f978-43d8-8838-84d41c7950eb",
             "description": "Burrata, marinated tomatoes, basil oil, grilled bread.",
             "dietaryTags": [
               "vegetarian"
@@ -764,7 +808,7 @@
             "allowInstructions": true
           },
           {
-            "id": "62dc481a-b96f-4910-b2b7-604102a11f11",
+            "id": "0a0b8736-e38e-4b21-81b1-b11bd910dbf3",
             "name": "Garlic knots (6)",
             "image": null,
             "price": 750,
@@ -782,8 +826,8 @@
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.913Z",
-            "categoryId": "76d80245-4ea3-4bc9-afcf-afdb522805b3",
+            "updatedAt": "2026-12-22T17:10:52.745Z",
+            "categoryId": "2bfcb883-f978-43d8-8838-84d41c7950eb",
             "description": "Pizza dough, garlic butter, parsley, parmigiano.",
             "dietaryTags": [
               "vegetarian"
@@ -794,7 +838,7 @@
             "allowInstructions": true
           },
           {
-            "id": "3ece6182-15c4-40b2-befb-56fc05b06135",
+            "id": "12fb5ce5-4e67-4dbc-9055-d79f1de38209",
             "name": "Meatballs al forno",
             "image": null,
             "price": 1350,
@@ -816,8 +860,8 @@
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.918Z",
-            "categoryId": "76d80245-4ea3-4bc9-afcf-afdb522805b3",
+            "updatedAt": "2026-12-22T17:10:52.749Z",
+            "categoryId": "2bfcb883-f978-43d8-8838-84d41c7950eb",
             "description": "Beef and pork, tomato, ricotta, focaccia.",
             "dietaryTags": [],
             "maxQuantity": null,
@@ -828,15 +872,15 @@
         ],
         "visible": true,
         "windows": [],
-        "updatedAt": "2026-12-15T02:38:53.800Z",
+        "updatedAt": "2026-12-22T17:10:52.639Z",
         "description": "For the table while the oven works."
       },
       {
-        "id": "d224c3f2-ff54-43ad-9cb3-5af63e0a2275",
+        "id": "dfb0aeec-dbae-42aa-b245-7b7744af786b",
         "name": "Salads",
         "items": [
           {
-            "id": "1c4c50f4-a3e6-4579-a424-fdc7760285d5",
+            "id": "71f1ca18-4184-49e2-b668-191c73b21928",
             "name": "Rucola",
             "image": null,
             "price": 1050,
@@ -850,8 +894,8 @@
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.923Z",
-            "categoryId": "d224c3f2-ff54-43ad-9cb3-5af63e0a2275",
+            "updatedAt": "2026-12-22T17:10:52.754Z",
+            "categoryId": "dfb0aeec-dbae-42aa-b245-7b7744af786b",
             "description": "Arugula, shaved parmigiano, lemon, olive oil.",
             "dietaryTags": [
               "vegetarian",
@@ -863,7 +907,7 @@
             "allowInstructions": true
           },
           {
-            "id": "59595d96-95bb-4ff3-9035-d14e756ca4ec",
+            "id": "ea0e45fa-0457-4210-80e2-7d27baf01700",
             "name": "Little gem Caesar",
             "image": null,
             "price": 1250,
@@ -889,8 +933,8 @@
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.927Z",
-            "categoryId": "d224c3f2-ff54-43ad-9cb3-5af63e0a2275",
+            "updatedAt": "2026-12-22T17:10:52.759Z",
+            "categoryId": "dfb0aeec-dbae-42aa-b245-7b7744af786b",
             "description": "Anchovy dressing, pizza-crust croutons, pecorino.",
             "dietaryTags": [],
             "maxQuantity": null,
@@ -899,7 +943,7 @@
             "allowInstructions": true
           },
           {
-            "id": "afe11b0d-85d1-4b65-b2c1-1304267a53a4",
+            "id": "4ca6dd66-0b0e-44bc-af83-761a9b98faf9",
             "name": "Farro & roasted squash",
             "image": null,
             "price": 1300,
@@ -913,8 +957,8 @@
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.931Z",
-            "categoryId": "d224c3f2-ff54-43ad-9cb3-5af63e0a2275",
+            "updatedAt": "2026-12-22T17:10:52.763Z",
+            "categoryId": "dfb0aeec-dbae-42aa-b245-7b7744af786b",
             "description": "Kale, pepitas, pickled onion, sherry vinaigrette.",
             "dietaryTags": [
               "vegan"
@@ -927,15 +971,15 @@
         ],
         "visible": true,
         "windows": [],
-        "updatedAt": "2026-12-15T02:38:53.804Z",
+        "updatedAt": "2026-12-22T17:10:52.643Z",
         "description": ""
       },
       {
-        "id": "952a2835-8c43-4466-9acd-98e18af9deb5",
+        "id": "93dbad36-76b4-44ef-a075-0e6ac8b50ea3",
         "name": "Dolci",
         "items": [
           {
-            "id": "efd153f8-ed99-4610-8925-5fc759663ebd",
+            "id": "d157c42f-24c4-4366-b619-7a38b51c4453",
             "name": "Tiramisù",
             "image": "photos/tiramisu.jpg",
             "price": 900,
@@ -957,8 +1001,8 @@
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.935Z",
-            "categoryId": "952a2835-8c43-4466-9acd-98e18af9deb5",
+            "updatedAt": "2026-12-22T17:10:52.768Z",
+            "categoryId": "93dbad36-76b4-44ef-a075-0e6ac8b50ea3",
             "description": "Espresso, mascarpone, cocoa. Made every morning.",
             "dietaryTags": [
               "vegetarian"
@@ -969,13 +1013,13 @@
             "allowInstructions": true
           },
           {
-            "id": "1e6f1c6b-7c23-4312-9d2c-3bd85855d177",
+            "id": "afc5f1af-88bb-4b19-b225-543b500a4016",
             "name": "Gelato",
             "image": null,
             "price": 700,
             "visible": true,
             "groupIds": [
-              "c468230c-8edd-4e9e-8e65-7c5d9b7d5a5e"
+              "2ac494b0-b084-4fb2-9243-b5d40b2ca09b"
             ],
             "variants": [],
             "allergens": [
@@ -989,8 +1033,8 @@
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.939Z",
-            "categoryId": "952a2835-8c43-4466-9acd-98e18af9deb5",
+            "updatedAt": "2026-12-22T17:10:52.773Z",
+            "categoryId": "93dbad36-76b4-44ef-a075-0e6ac8b50ea3",
             "description": "Two scoops from a local creamery.",
             "dietaryTags": [
               "vegetarian",
@@ -1002,7 +1046,7 @@
             "allowInstructions": true
           },
           {
-            "id": "810a1ce1-1701-4876-b67b-204c6a6440ab",
+            "id": "0b70a9f8-e1b3-4bbf-a9db-55f8f231de97",
             "name": "Hazelnut pizzetta",
             "image": "photos/hazelnut-pizzetta.jpg",
             "price": 1000,
@@ -1024,8 +1068,8 @@
               }
             ],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.943Z",
-            "categoryId": "952a2835-8c43-4466-9acd-98e18af9deb5",
+            "updatedAt": "2026-12-22T17:10:52.778Z",
+            "categoryId": "93dbad36-76b4-44ef-a075-0e6ac8b50ea3",
             "description": "Small dough, chocolate hazelnut spread, powdered sugar.",
             "dietaryTags": [
               "vegetarian"
@@ -1038,27 +1082,27 @@
         ],
         "visible": true,
         "windows": [],
-        "updatedAt": "2026-12-15T02:38:53.809Z",
+        "updatedAt": "2026-12-22T17:10:52.647Z",
         "description": ""
       },
       {
-        "id": "e00da9a8-e062-4138-8b5a-bb611a1ebbae",
+        "id": "03c8e1ff-7726-45c6-850a-ada28205c310",
         "name": "Drinks",
         "items": [
           {
-            "id": "0de3c737-6c89-43b0-9c90-4ef8c2880e7e",
+            "id": "3a1a3ce4-5efe-484e-9847-b31cef29834e",
             "name": "Italian soda",
             "image": null,
             "price": 450,
             "visible": true,
             "groupIds": [
-              "16f4237f-440e-40fe-83c4-a8bed892862c"
+              "94f80625-9abd-42da-a436-4e7faad63b17"
             ],
             "variants": [],
             "allergens": [],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.947Z",
-            "categoryId": "e00da9a8-e062-4138-8b5a-bb611a1ebbae",
+            "updatedAt": "2026-12-22T17:10:52.783Z",
+            "categoryId": "03c8e1ff-7726-45c6-850a-ada28205c310",
             "description": "",
             "dietaryTags": [
               "vegan",
@@ -1070,7 +1114,7 @@
             "allowInstructions": true
           },
           {
-            "id": "f4a58289-0e99-4e40-ae29-6d0a9c3410c8",
+            "id": "8803eb0e-6f5e-47be-b329-22700fcdbe0d",
             "name": "House lemonade",
             "image": null,
             "price": null,
@@ -1078,14 +1122,14 @@
             "groupIds": [],
             "variants": [
               {
-                "id": "ecc80782-7692-47c1-82c2-aa8baa3db9eb",
+                "id": "d51b9eba-e76f-4147-9eb5-194b84eb372d",
                 "name": "Regular",
                 "price": 450,
                 "available": true,
                 "availableAgainAt": null
               },
               {
-                "id": "f2eb19eb-aa12-48ef-a4cf-0a6cfa82dd12",
+                "id": "681079bb-3ff6-4fc8-a8db-d5e12d0545de",
                 "name": "Large",
                 "price": 600,
                 "available": true,
@@ -1094,8 +1138,8 @@
             ],
             "allergens": [],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.951Z",
-            "categoryId": "e00da9a8-e062-4138-8b5a-bb611a1ebbae",
+            "updatedAt": "2026-12-22T17:10:52.787Z",
+            "categoryId": "03c8e1ff-7726-45c6-850a-ada28205c310",
             "description": "",
             "dietaryTags": [
               "vegan",
@@ -1107,7 +1151,7 @@
             "allowInstructions": true
           },
           {
-            "id": "88e31ab9-5d50-400a-9674-35c8aa6d92e2",
+            "id": "0ae6c92c-13be-44ac-8ef5-e8be941f8d63",
             "name": "Sparkling water",
             "image": null,
             "price": 300,
@@ -1116,8 +1160,8 @@
             "variants": [],
             "allergens": [],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.955Z",
-            "categoryId": "e00da9a8-e062-4138-8b5a-bb611a1ebbae",
+            "updatedAt": "2026-12-22T17:10:52.793Z",
+            "categoryId": "03c8e1ff-7726-45c6-850a-ada28205c310",
             "description": "",
             "dietaryTags": [
               "vegan",
@@ -1129,7 +1173,7 @@
             "allowInstructions": true
           },
           {
-            "id": "bfec3000-5d11-4c48-82b6-773daa12a3d9",
+            "id": "45055608-cf31-49f2-9f57-6c1005ab7f89",
             "name": "Cold brew",
             "image": null,
             "price": 450,
@@ -1138,8 +1182,8 @@
             "variants": [],
             "allergens": [],
             "available": true,
-            "updatedAt": "2026-12-15T02:38:53.959Z",
-            "categoryId": "e00da9a8-e062-4138-8b5a-bb611a1ebbae",
+            "updatedAt": "2026-12-22T17:10:52.797Z",
+            "categoryId": "03c8e1ff-7726-45c6-850a-ada28205c310",
             "description": "",
             "dietaryTags": [
               "vegan",
@@ -1153,7 +1197,7 @@
         ],
         "visible": true,
         "windows": [],
-        "updatedAt": "2026-12-15T02:38:53.813Z",
+        "updatedAt": "2026-12-22T17:10:52.651Z",
         "description": "All non-alcoholic."
       }
     ],
@@ -1201,17 +1245,17 @@
         "builtin": true
       }
     ],
-    "nextOpening": "2026-12-15T05:00:00.000Z",
+    "nextOpening": "2026-12-23T05:00:00.000Z",
     "modifierGroups": [
       {
-        "id": "0bf1bf2e-f666-4449-9447-9ecb525a997f",
+        "id": "54655ff4-c877-4fc0-888e-2f737b11730b",
         "max": 5,
         "min": 0,
         "name": "Add toppings",
         "usedBy": 10,
         "options": [
           {
-            "id": "98073e07-221d-4c0b-b388-0c27ab3b7798",
+            "id": "04060487-3fee-418b-9492-cb46ac33c6ef",
             "name": "Buffalo mozzarella",
             "available": true,
             "isDefault": false,
@@ -1219,7 +1263,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "2b8e7961-9ab0-4bb9-b338-42f38cc65f71",
+            "id": "956f0426-70b6-46f0-831f-77ae1771b026",
             "name": "Fior di latte",
             "available": true,
             "isDefault": false,
@@ -1227,7 +1271,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "d613a5dc-7ef1-4945-840a-caff2579d00f",
+            "id": "c778e029-3160-406e-8b5d-59747e0a2966",
             "name": "Spicy nduja",
             "available": true,
             "isDefault": false,
@@ -1235,7 +1279,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "baaef292-4388-4339-9a82-266093a8405e",
+            "id": "c2078624-2555-4172-b3c1-99777e6d51d4",
             "name": "Fennel sausage",
             "available": true,
             "isDefault": false,
@@ -1243,7 +1287,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "eb685e10-1cee-4251-a6b0-7f72e5e50824",
+            "id": "ddca16e9-7eb3-461e-9e29-fb28ed401e63",
             "name": "Prosciutto",
             "available": true,
             "isDefault": false,
@@ -1251,7 +1295,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "70966b31-76c4-4abc-8acb-6a2239af5f11",
+            "id": "75cb1a1a-f772-4400-bba7-6cafaf63cd4c",
             "name": "Roasted mushrooms",
             "available": true,
             "isDefault": false,
@@ -1259,7 +1303,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "b5f9db23-e9d6-47de-b652-07b1e07c046a",
+            "id": "1d9d912e-4df7-460a-aa78-588347c424e9",
             "name": "Calabrian chili",
             "available": true,
             "isDefault": false,
@@ -1267,7 +1311,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "addee717-6199-4cbb-90d0-24c174942be5",
+            "id": "2f9d996f-8d6c-4a02-907f-856d291d2e56",
             "name": "Castelvetrano olives",
             "available": true,
             "isDefault": false,
@@ -1275,7 +1319,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "2f761d67-e04d-41dd-9b52-f9cca5b4cee6",
+            "id": "fb9dc687-fe60-4334-9fd8-b0f4801fea99",
             "name": "Anchovies",
             "available": true,
             "isDefault": false,
@@ -1283,7 +1327,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "bc928d0e-2ebc-433a-a801-7dd75b66e058",
+            "id": "655b1c18-4f2b-416c-b687-389f96b00138",
             "name": "Arugula",
             "available": true,
             "isDefault": false,
@@ -1291,7 +1335,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "3b820cb7-4bd7-49db-9722-c57f77c49863",
+            "id": "fc896642-eebd-4971-9398-67f36dc97674",
             "name": "Hot honey",
             "available": true,
             "isDefault": false,
@@ -1299,18 +1343,18 @@
             "availableAgainAt": null
           }
         ],
-        "updatedAt": "2026-12-15T02:38:53.748Z",
+        "updatedAt": "2026-12-22T17:10:52.593Z",
         "description": "Up to five."
       },
       {
-        "id": "d72f16b4-6b48-43bb-9fd9-bd63c0823dc9",
+        "id": "87f1319c-b325-4b97-8f1b-a3df45a99164",
         "max": 1,
         "min": 0,
         "name": "Base",
         "usedBy": 11,
         "options": [
           {
-            "id": "df35f152-e651-4264-8e88-5822b18239af",
+            "id": "aa94096d-05f4-44c6-aa04-f90c81ad82d0",
             "name": "Gluten-free base",
             "available": true,
             "isDefault": false,
@@ -1318,18 +1362,18 @@
             "availableAgainAt": null
           }
         ],
-        "updatedAt": "2026-12-15T02:38:53.760Z",
+        "updatedAt": "2026-12-22T17:10:52.604Z",
         "description": "Gluten-free bases are baked in the same oven."
       },
       {
-        "id": "16f4237f-440e-40fe-83c4-a8bed892862c",
+        "id": "94f80625-9abd-42da-a436-4e7faad63b17",
         "max": 1,
         "min": 1,
         "name": "Flavor",
         "usedBy": 1,
         "options": [
           {
-            "id": "db94be18-516a-4abf-a8ed-2e84679f9cce",
+            "id": "62fbb180-879d-4ea2-9bf6-e71042c498b0",
             "name": "Blood orange",
             "available": true,
             "isDefault": true,
@@ -1337,7 +1381,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "9ad47be7-722c-43b0-b14e-32b2245133d5",
+            "id": "43bcf35f-dd9c-4569-a626-bbdfd63e3a18",
             "name": "Lemon",
             "available": true,
             "isDefault": false,
@@ -1345,7 +1389,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "9d678827-851a-4a55-b7a6-73be14b62114",
+            "id": "85eebc7a-23d2-4162-9db4-659cce73bb36",
             "name": "Bitter chinotto",
             "available": true,
             "isDefault": false,
@@ -1353,18 +1397,18 @@
             "availableAgainAt": null
           }
         ],
-        "updatedAt": "2026-12-15T02:38:53.776Z",
+        "updatedAt": "2026-12-22T17:10:52.618Z",
         "description": ""
       },
       {
-        "id": "553742d9-10c5-4a67-82b1-9f20ce64387a",
+        "id": "77028b4a-73f3-400f-a74e-836b61c4f97e",
         "max": 2,
         "min": 0,
         "name": "Oil for the crust",
         "usedBy": 10,
         "options": [
           {
-            "id": "ad17af81-12bd-4547-af18-2f987613063b",
+            "id": "9cd2df19-e897-4b83-9812-493c98f02711",
             "name": "Chili oil",
             "available": true,
             "isDefault": false,
@@ -1372,7 +1416,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "aec9aaca-a807-4f21-809b-f4b9f0ff9874",
+            "id": "036751b0-f228-44f3-8e5e-b9b2c7e403b1",
             "name": "Garlic oil",
             "available": true,
             "isDefault": false,
@@ -1380,18 +1424,18 @@
             "availableAgainAt": null
           }
         ],
-        "updatedAt": "2026-12-15T02:38:53.765Z",
+        "updatedAt": "2026-12-22T17:10:52.609Z",
         "description": ""
       },
       {
-        "id": "c468230c-8edd-4e9e-8e65-7c5d9b7d5a5e",
+        "id": "2ac494b0-b084-4fb2-9243-b5d40b2ca09b",
         "max": 2,
         "min": 2,
         "name": "Two scoops",
         "usedBy": 1,
         "options": [
           {
-            "id": "3ab4561d-7f2e-40f5-81a2-db49b9f72a36",
+            "id": "7642c855-54b5-4371-b3fb-6a59ec8762ba",
             "name": "Fior di latte",
             "available": true,
             "isDefault": false,
@@ -1399,7 +1443,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "1aceae60-ea12-4828-8b08-f6406481a3a8",
+            "id": "04138ba8-7560-42c8-856f-a28d0ef3ee40",
             "name": "Pistachio",
             "available": true,
             "isDefault": false,
@@ -1407,7 +1451,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "7d8de336-f402-477a-be6e-aa31d8bb4e73",
+            "id": "5b5ec572-1fe2-4efc-b90c-1d88732d93ac",
             "name": "Dark chocolate",
             "available": true,
             "isDefault": false,
@@ -1415,7 +1459,7 @@
             "availableAgainAt": null
           },
           {
-            "id": "216d633d-3578-446c-b0b4-2c87ea7fea54",
+            "id": "cb07abc7-3088-424a-8035-78782acf7842",
             "name": "Lemon sorbetto",
             "available": true,
             "isDefault": false,
@@ -1423,7 +1467,7 @@
             "availableAgainAt": null
           }
         ],
-        "updatedAt": "2026-12-15T02:38:53.770Z",
+        "updatedAt": "2026-12-22T17:10:52.613Z",
         "description": ""
       }
     ]
@@ -1540,17 +1584,17 @@
     "closures": [],
     "deliveryZones": [
       {
-        "id": "6fcb0549-55fc-4de4-8764-83209b913d22",
+        "id": "673bc23b-f37a-40b0-baf2-f2d42fd9b637",
         "fee": 299,
         "name": "Federal Hill",
         "active": true,
         "minimum": 1800,
         "freeOver": 4500,
         "postcodes": [],
-        "updatedAt": "2026-12-15T02:38:53.697Z"
+        "updatedAt": "2026-12-22T17:10:52.555Z"
       },
       {
-        "id": "32493afc-8c69-42f4-8749-976649f40973",
+        "id": "126f191d-91fc-4d4e-a533-c4c22bd60e08",
         "fee": 299,
         "name": "Downcity",
         "active": true,
@@ -1562,10 +1606,10 @@
             "postcode": "02903"
           }
         ],
-        "updatedAt": "2026-12-15T02:38:53.709Z"
+        "updatedAt": "2026-12-22T17:10:52.562Z"
       },
       {
-        "id": "71782285-5001-48f1-9832-a38e89feaa3f",
+        "id": "cfc6d22b-b6bc-4ebd-8923-b410f0d8b1b1",
         "fee": 399,
         "name": "Fox Point",
         "active": true,
@@ -1577,10 +1621,10 @@
             "postcode": "02906"
           }
         ],
-        "updatedAt": "2026-12-15T02:38:53.719Z"
+        "updatedAt": "2026-12-22T17:10:52.569Z"
       },
       {
-        "id": "4172d5e0-7de0-4a66-b4bf-2ce4b60ac357",
+        "id": "b270e127-00f8-40da-b6e8-05899cb067f0",
         "fee": 599,
         "name": "Pawtucket",
         "active": false,
@@ -1592,7 +1636,7 @@
             "postcode": "02860"
           }
         ],
-        "updatedAt": "2026-12-15T02:38:53.725Z"
+        "updatedAt": "2026-12-22T17:10:52.575Z"
       }
     ],
     "paymentMethods": [

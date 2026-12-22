@@ -78,7 +78,33 @@ try {
   await call('restaurant_admin_save_payment_methods', { p_methods: [{ code: 'cash', enabled: true, pickup: true, delivery: true }, { code: 'card_in_person', enabled: true, pickup: true, delivery: false }] });
 
   // ---- Option groups --------------------------------------------------------
-  const group = async (g) => (await call('restaurant_admin_save_modifier_group', { p_group: g })).id;
+  // What an option brings into a dish. Every dish that offers it says "may contain",
+  // so a choice never adds an allergen the page did not mention.
+  const BRINGS = {
+    'Anchovies': ['fish'],
+    'Buffalo mozzarella': ['milk'],
+    'Dark chocolate': ['milk'],
+    'Fior di latte': ['milk'],
+    'Pistachio': ['milk', 'nuts'],
+  };
+  const broughtBy = new Map();
+  const group = async (g) => {
+    const { id } = await call('restaurant_admin_save_modifier_group', { p_group: g });
+    broughtBy.set(id, g.options.flatMap((x) => BRINGS[x.name] ?? []));
+    return id;
+  };
+  const withOptions = (i) => {
+    if (!i.allergens) return i;
+    const stated = new Set(i.allergens.map((x) => x.code));
+    const added = [...new Set((i.groupIds ?? []).flatMap((id) => broughtBy.get(id) ?? []))].filter((code) => !stated.has(code));
+    // A dish is not called gluten-free or dairy-free when one of its own options is not.
+    const off = [added.includes('gluten') && 'gluten_free', added.includes('milk') && 'dairy_free'];
+    return {
+      ...i,
+      allergens: [...i.allergens, ...added.map((code) => ({ code, level: 'may_contain' }))],
+      ...(i.dietaryTags ? { dietaryTags: i.dietaryTags.filter((tag) => !off.includes(tag)) } : {}),
+    };
+  };
   const o = (name, priceDelta = 0, isDefault = false) => ({ name, priceDelta, isDefault });
   const toppings = await group({
     name: 'Add toppings', description: 'Up to five.', min: 0, max: 5,
@@ -103,7 +129,7 @@ try {
   const A = (codes, may = []) => ({ allergenInfo: 'provided', allergens: [...codes.map((code) => ({ code, level: 'contains' })), ...may.map((code) => ({ code, level: 'may_contain' }))] });
   const v = (name, price) => ({ name, price });
   const ids = {};
-  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...i } })).id; return ids[i.name]; };
+  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...withOptions(i) } })).id; return ids[i.name]; };
   const pie = (categoryId, name, description, p12, p16, allergens, tags = []) => item({
     categoryId, name, description, variants: [v('12"', p12), v('16"', p16)], groupIds: [toppings, base, oil], ...allergens, dietaryTags: tags,
   });
