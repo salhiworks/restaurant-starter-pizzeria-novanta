@@ -5,7 +5,7 @@ import { readTrackingToken, trackingPath, type OrderStatus, type TrackedOrder } 
 import { useReadable, useTracking } from '@profitstudio/restaurant-engine/react';
 import { client, demo, isSimulated } from '../lib/engine';
 import { money, phone, timeIn } from '../lib/format';
-import { Link } from '../lib/router';
+import { Link, onNavigate } from '../lib/router';
 import { menu, myOrders } from '../lib/store';
 import { Dial } from './Dial';
 import { inches, WithNumerals } from './Num';
@@ -34,10 +34,15 @@ const STEPS: Record<'pickup' | 'delivery', OrderStatus[]> = {
   pickup: ['received', 'accepted', 'preparing', 'ready', 'completed'],
   delivery: ['received', 'accepted', 'preparing', 'out_for_delivery', 'completed'],
 };
+/** The step the drawing shows. A delivery has no 'ready' step of its own: until it leaves, the drawing stays where 'preparing' brought it. */
+const drawn = (o: TrackedOrder): OrderStatus => (o.method === 'delivery' && o.status === 'ready' ? 'preparing' : o.status);
+/** The headline of an order that ended without food: plain words instead of the cheerful ones. */
+const ENDED_AS: Partial<Record<OrderStatus, string>> = { rejected: 'This order was not accepted.', expired: 'This order was not accepted.', cancelled: 'This order was cancelled.', no_show: 'This order was not picked up.' };
 
 function useToken() {
   const [token, setToken] = useState(() => readTrackingToken(location.hash));
-  useEffect(() => { const on = () => setToken(readTrackingToken(location.hash)); window.addEventListener('hashchange', on); return () => window.removeEventListener('hashchange', on); }, []);
+  // The website's own links change the address without a hashchange: listen to both.
+  useEffect(() => { const on = () => setToken(readTrackingToken(location.hash)); const off = onNavigate(on); window.addEventListener('hashchange', on); return () => { off(); window.removeEventListener('hashchange', on); }; }, []);
   return token;
 }
 
@@ -57,7 +62,7 @@ export function OrderPlaced() {
   return (
     <>
       <p className="eyebrow">Order placed</p>
-      <h1 className="page-title">Order in. Oven’s hot.</h1>
+      <h1 className="page-title">{(o && ENDED_AS[o.status]) ?? 'Order in. Oven’s hot.'}</h1>
       {isSimulated && <p className="demo-note" role="note">Demo order: no restaurant receives this. It lives in this browser only.</p>}
       {t.status === 'loading' && <p role="status" className="co-sub">Loading your order…</p>}
       {o && (
@@ -66,7 +71,7 @@ export function OrderPlaced() {
             <ProgressDial o={o} />
             <div className="track-head">
               <p className="order-code">Order <span className="num">{o.code}</span></p>
-              <p className="status-line">{o.status === 'received' ? <WithNumerals text={`${o.business.name} will confirm it shortly${o.acceptanceDeadline ? `, by ${timeIn(o.acceptanceDeadline, tz)}` : ''}.`} /> : STATUS[o.status]}</p>
+              <p className="status-line">{o.status === 'received' ? <WithNumerals text={`${o.business.name} will confirm it shortly${o.acceptanceDeadline ? `, by ${timeIn(o.acceptanceDeadline, tz)}` : ''}.`} /> : <>{STATUS[o.status]}{FINAL_BAD.includes(o.status) && o.reason && REASON[o.reason] ? ` — ${REASON[o.reason]}` : ''}</>}</p>
               <p className="track-note">Keep this page’s link to follow your order. Anyone with the link can see it, so share it only with people picking up for you.</p>
               <div className="track-actions">
                 <Link to={trackingPath(token, '/track')} className="btn btn-primary">Track this order</Link>
@@ -115,7 +120,7 @@ export function Track() {
 function ProgressDial({ o }: { o: TrackedOrder }) {
   const final = FINAL_BAD.includes(o.status);
   const steps = STEPS[o.method];
-  const idx = steps.indexOf(o.status);
+  const idx = steps.indexOf(drawn(o));
   const filled = final ? 0 : o.status === 'completed' ? 1 : (idx + 1) / steps.length;
   const open = !final && o.status !== 'completed';
   const tz = useRestaurantTz();
@@ -123,7 +128,7 @@ function ProgressDial({ o }: { o: TrackedOrder }) {
     <div className={`progress${final ? ' is-final' : ''}`} aria-hidden="true">
       <Dial filled={filled} inner={86} />
       <div className="progress-center">
-        <p className="progress-status">{SHORT[o.status]}</p>
+        <p className="progress-status">{o.method === 'delivery' && o.status === 'ready' ? 'Ready for the driver' : SHORT[o.status]}</p>
         {open && <p className="progress-time num">{timeIn(o.estimatedReadyAt, tz)}</p>}
         {open && <p className="progress-label">{o.asap ? 'Estimated' : 'Scheduled'}</p>}
       </div>

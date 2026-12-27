@@ -774,3 +774,25 @@ html:has(.site-header.nav-open) { overflow: hidden; }
   .motion-toggle { display: none; } /* nothing moves, so there is nothing to pause */
   .pie:hover .pie-photo img, .feature:hover .pie-photo img { transform: none; }
 }
+
+/* A long business name wraps between its words on phones, and the buttons keep their place. A name that fits on one line looks the same as before. */
+@media (max-width: 979px) {
+  .wordmark { flex: 0 1 auto; min-width: 0; }
+  .wordmark-name { min-width: 0; white-space: normal; overflow-wrap: anywhere; text-wrap: balance; }
+  .order-btn { flex: none; }
+}
+
+/* Names longer than this design's own: two lines instead of a header that runs off the screen. */
+.header-row:has(.is-long) .wordmark { flex: 0 1 auto; min-width: 0; }
+.header-row:has(.is-long) .wordmark-mark { flex: none; }
+.header-row .wordmark-name.is-long { min-width: 0; max-width: none; white-space: normal; line-height: 1.02; text-wrap: balance; overflow-wrap: anywhere; }
+.header-row:has(.is-long) .wordmark-place { display: none; }
+.header-row:has(.is-long) :is(.nav, .order-btn) { flex: none; }
+.header-row:has(.is-long) .nav a { white-space: nowrap; }
+@media (max-width: 719px) { .header-row .wordmark-name.is-long { font-size: min(17px, 4.3vw); } }
+
+/* One very long word: a little smaller, so it stays in one piece. */
+@media (max-width: 719px) {
+  .header-row .wordmark-name.long-word { font-size: min(16px, 3.7vw); }
+  body:has(.long-word) .footer-mark { font-size: min(30px, 7.8vw); }
+}
